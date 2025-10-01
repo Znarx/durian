@@ -1,0 +1,5 @@
+0 Algal spots
+1 Yellow leaf
+2 Healthy leaf
+3 Leaf Spot
+4 Leaf blight
